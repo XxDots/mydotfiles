@@ -3,6 +3,7 @@
     font-size: 9px;
     font-weight: 600;
     border: none;
+    border-radius: 8px;
     min-height: 0;
 }
 
@@ -11,7 +12,7 @@ window#waybar {
     color: #e6e6eb;
 
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 20px;
+    /* border-radius: 0px; */
 
     transition: background 0.2s ease;
 }
@@ -19,7 +20,7 @@ window#waybar {
 #tray {
   padding: 0 8px;
   margin: 5px 2px;
-  border-radius: 10px;
+  /* border-radius: 0px; */
   background: rgba(25, 27, 35, 0.92);
 }
 
@@ -34,7 +35,7 @@ window#waybar {
 #workspaces button {
     color: #999eac;
     background: transparent;
-    border-radius: 12px;
+    /* border-radius: 0px; */
     padding: 0 9px;
     margin: 5px 2px;
 }
@@ -58,7 +59,7 @@ window#waybar {
 #battery {
     padding: 0 10px;
     margin: 5px 2px;
-    border-radius: 10px;
+    /* border-radius: 0px; */
 }
 
 #network {

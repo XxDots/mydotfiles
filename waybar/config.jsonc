@@ -27,8 +27,8 @@
   ],
 
   "tray": {
-    "icon-size": 18,
-    "spacing": 6,
+    "icon-size": 12,
+    "spacing": 3,
     "show-passive-item": true
   },
 
