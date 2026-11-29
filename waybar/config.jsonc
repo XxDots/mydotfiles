@@ -6,8 +6,9 @@
   "margin-top": 2,
   "margin-left": 0,
   "margin-right": 0,
+  "margin-bottom": 0,
   "spacing": 8,
-  "exclusive": true,
+  // "exclusive": true,
   "fixed-center": true,
 
 
