@@ -1,0 +1,74 @@
+{
+  "layer": "top",
+  "position": "top",
+  "width": 800,
+  "height": 20,
+  "margin-top": 2,
+  "margin-left": 0,
+  "margin-right": 0,
+  "spacing": 8,
+  "exclusive": true,
+  "fixed-center": true,
+
+
+  "modules-left": [
+    "hyprland/workspaces",
+    "tray"
+  ],
+
+
+  "modules-center": [
+    "clock",
+ ],
+
+
+  "modules-right": [
+    "network",
+    "pulseaudio",
+    "battery"
+  ],
+
+
+  "tray": {
+    "icon-size": 18,
+    "spacing": 6,
+    "show-passive-item": true
+  },
+
+  "hyprland/workspaces": {
+    "format": "{id}",
+    "on-click": "activate",
+    "disable-scroll": true,
+    "all-outputs": false
+  },
+
+  "clock": {
+    "format": "{:%a, %d %b  ·  %H:%M}",
+    "tooltip": true,
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+
+  "network": {
+    "format-wifi": "WIFI",
+    "format-ethernet": "LAN",
+    "format-disconnected": "OFFLINE",
+    "tooltip-format": "{ifname}: {ipaddr}"
+  },
+
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTED",
+    "scroll-step": 2,
+    "on-click": "pavucontrol"
+  },
+
+  "battery": {
+    "format": "BAT {capacity}%",
+    "format-charging": "CHG {capacity}%",
+    "format-full": "FULL {capacity}%",
+    "states": {
+      "warning": 30,
+      "critical": 15
+    }
+  }
+}

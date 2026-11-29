@@ -1,0 +1,83 @@
+* {
+    font-family: "iosevka";
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 1px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(25, 27, 35, 0.92);
+    color: #e6e6eb;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+
+    transition: background 0.2s ease;
+}
+
+#tray {
+  padding: 0 8px;
+  margin: 5px 2px;
+  border-radius: 10px;
+  background: rgba(25, 27, 35, 0.92);
+}
+
+#tray menuitem {
+  background: transparent;
+}
+
+#workspaces {
+    padding: 0 10px;
+}
+
+#workspaces button {
+    color: #999eac;
+    background: transparent;
+    border-radius: 12px;
+    padding: 0 9px;
+    margin: 5px 2px;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+#clock {
+    color: #ffffff;
+    padding: 0 14px;
+}
+
+#network,
+#pulseaudio,
+#battery {
+    padding: 0 10px;
+    margin: 5px 2px;
+    border-radius: 10px;
+}
+
+#network {
+    color: #a6c8ff;
+}
+
+#pulseaudio {
+    color: #c9b8ff;
+}
+
+#battery {
+    color: #a6e3a1;
+    padding-right: 16px;
+}
+
+#battery.warning {
+    color: #f9e2af;
+}
+
+#battery.critical {
+    color: #f38ba8;
+}
