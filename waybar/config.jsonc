@@ -7,8 +7,6 @@
   "margin-left": 0,
   "margin-right": 0,
   "margin-bottom": 0,
-  // "spacing": 8,
-  // "exclusive": true,
   "fixed-center": true,
 
   "modules-left": [
@@ -17,10 +15,12 @@
   ],
 
   "modules-center": [
-    "clock",
+    "clock"
   ],
 
   "modules-right": [
+    "custom/wallpaper-add",
+    "custom/wallpaper-remove",
     "network",
     "pulseaudio",
     "battery",
@@ -90,6 +90,18 @@
       "warning": 30,
       "critical": 15
     }
+  },
+
+  "custom/wallpaper-add": {
+    "format": "",
+    "tooltip": "Add wallpaper",
+    "on-click": "~/.config/wallpick/scripts/add-wallpaper.sh"
+  },
+
+  "custom/wallpaper-remove": {
+    "format": "",
+    "tooltip": "Remove wallpaper",
+    "on-click": "~/.config/wallpick/scripts/remove-wallpaper.sh"
   },
 
   "custom/power": {

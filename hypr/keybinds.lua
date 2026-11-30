@@ -16,6 +16,8 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(programs.fileManager))
 hl.bind(mainMod .. " + W", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(programs.menu .. " --show drun"))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(programs.wallpaperPicker))
+hl.bind(mainMod .. " + CTRL + W", hl.dsp.exec_cmd("~/.config/wallpick/scripts/add-wallpaper.sh"))
+hl.bind(mainMod .. " + SHIFT + CTRL + W", hl.dsp.exec_cmd("~/.config/wallpick/scripts/remove-wallpaper.sh"))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 
