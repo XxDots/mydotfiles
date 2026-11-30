@@ -4,5 +4,6 @@
   "recursive": true,
   "cacheThumbnails": true,
   "thumbnailSize": 256,
-  "wallpaperDir": "/home/oreo/Pictures/wallpapers"
+  "wallpaperDir": "/home/oreo/Pictures/wallpapers",
+  "applyOnSelect": false
 }
