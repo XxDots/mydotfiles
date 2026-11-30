@@ -2,12 +2,12 @@
   "layer": "top",
   "position": "top",
   "width": 800,
-  "height": 20,
+  "height": 23,
   "margin-top": 2,
   "margin-left": 0,
   "margin-right": 0,
   "margin-bottom": 0,
-  "spacing": 8,
+  // "spacing": 8,
   // "exclusive": true,
   "fixed-center": true,
 
@@ -23,7 +23,8 @@
   "modules-right": [
     "network",
     "pulseaudio",
-    "battery"
+    "battery",
+    "custom/power"
   ],
 
   "tray": {
@@ -89,5 +90,10 @@
       "warning": 30,
       "critical": 15
     }
+  },
+
+  "custom/power": {
+    "format": "",
+    "on-click": "~/.config/waybar/scripts/power-menu.sh"
   }
 }
