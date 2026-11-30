@@ -97,5 +97,18 @@
   "custom/power": {
     "format": "",
     "on-click": "~/.config/waybar/scripts/power-menu.sh"
+  },
+
+  "custom/arch": {
+    "format": "󰣇",
+    "tooltip": "Application Launcher",
+    "on-click": "wofi --show drun"
+  },
+
+  "custom/cachy-update": {
+    "exec": "~/.config/waybar/scripts/cachy-update.sh",
+    "interval": 300,
+    "return-type": "json",
+    "on-click": "kitty -e cachy-update"
   }
 }

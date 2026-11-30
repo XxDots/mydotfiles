@@ -91,3 +91,31 @@ window#waybar {
 #custom-power:hover {
   background: rgba(255, 255, 255, 0.10);
 }
+
+#custom-arch {
+  padding: 0 14px;
+  color: #1793d1;
+  font-size: 14px;
+}
+
+#custom-arch:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+#custom-cachy-update {
+  padding: 0 10px;
+  margin: 5px 2px;
+  color: #a6e3a1;
+}
+
+#custom-cachy-update.has-updates {
+  color: #f9e2af;
+}
+
+#custom-cachy-update.no-updates {
+  color: #a6e3a1;
+}
+
+#custom-cachy-update:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
