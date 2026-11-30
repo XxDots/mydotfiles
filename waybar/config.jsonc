@@ -10,6 +10,7 @@
   "fixed-center": true,
 
   "modules-left": [
+    "custom/arch",
     "hyprland/workspaces",
     "tray"
   ],
@@ -21,6 +22,7 @@
   "modules-right": [
     "custom/wallpaper-add",
     "custom/wallpaper-remove",
+    "custom/cachy-update",
     "network",
     "pulseaudio",
     "battery",
@@ -90,18 +92,6 @@
       "warning": 30,
       "critical": 15
     }
-  },
-
-  "custom/wallpaper-add": {
-    "format": "",
-    "tooltip": "Add wallpaper",
-    "on-click": "~/.config/wallpick/scripts/add-wallpaper.sh"
-  },
-
-  "custom/wallpaper-remove": {
-    "format": "",
-    "tooltip": "Remove wallpaper",
-    "on-click": "~/.config/wallpick/scripts/remove-wallpaper.sh"
   },
 
   "custom/power": {

@@ -1,0 +1,69 @@
+{
+  "presets": [
+    {
+      "name": "Smooth Grow",
+      "type": "grow",
+      "duration": 800,
+      "fps": 144,
+      "angle": 0,
+      "pos": "center"
+    },
+    {
+      "name": "Wave Horizontal",
+      "type": "wave",
+      "duration": 1200,
+      "fps": 144,
+      "angle": 90,
+      "pos": "center"
+    },
+    {
+      "name": "Fade Only",
+      "type": "fade",
+      "duration": 500,
+      "fps": 144,
+      "angle": 0,
+      "pos": "center"
+    },
+    {
+      "name": "Outer Zoom",
+      "type": "outer",
+      "duration": 1000,
+      "fps": 144,
+      "angle": 0,
+      "pos": "center"
+    },
+    {
+      "name": "Random Pick",
+      "type": "random",
+      "duration": 800,
+      "fps": 144,
+      "angle": 0,
+      "pos": "center"
+    },
+    {
+      "name": "Slide Left",
+      "type": "slide",
+      "duration": 800,
+      "fps": 144,
+      "angle": 180,
+      "pos": "center"
+    },
+    {
+      "name": "Slide Right",
+      "type": "slide",
+      "duration": 800,
+      "fps": 144,
+      "angle": 0,
+      "pos": "center"
+    },
+    {
+      "name": "Zoom Center",
+      "type": "grow",
+      "duration": 1000,
+      "fps": 144,
+      "angle": 0,
+      "pos": "center"
+    }
+  ],
+  "per_monitor": {}
+}

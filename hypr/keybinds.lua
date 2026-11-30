@@ -14,10 +14,15 @@ local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- )
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(programs.fileManager))
 hl.bind(mainMod .. " + W", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(programs.menu .. " --show drun"))
-hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(programs.wallpaperPicker))
-hl.bind(mainMod .. " + CTRL + W", hl.dsp.exec_cmd("~/.config/wallpick/scripts/add-wallpaper.sh"))
-hl.bind(mainMod .. " + SHIFT + CTRL + W", hl.dsp.exec_cmd("~/.config/wallpick/scripts/remove-wallpaper.sh"))
+-- Waypaper (awww/swww) keybinds
+hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("waypaper"))
+hl.bind(mainMod .. " + CTRL + W", hl.dsp.exec_cmd("waypaper --next"))
+hl.bind(mainMod .. " + ALT + W", hl.dsp.exec_cmd("waypaper --prev"))
+hl.bind(mainMod .. " + SHIFT + CTRL + W", hl.dsp.exec_cmd("waypaper --random"))
+hl.bind(mainMod .. " + ALT + CTRL + W", hl.dsp.exec_cmd("waypaper --toggle-slideshow"))
+
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 

@@ -1,0 +1,13 @@
+[Unit]
+Description=Waypaper GUI (auto-start slideshow)
+After=awww-daemon.service
+Requires=awww-daemon.service
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/waypaper --start-slideshow
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
