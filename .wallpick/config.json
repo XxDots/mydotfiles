@@ -1,0 +1,8 @@
+{
+  "backend": "awww",
+  "directory": "/home/oreo/Pictures/wallpapers",
+  "recursive": true,
+  "cacheThumbnails": true,
+  "thumbnailSize": 256,
+  "wallpaperDir": "/home/oreo/Pictures/wallpapers"
+}
