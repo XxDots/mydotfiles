@@ -9,7 +9,7 @@ NOTIFY="notify-send -a WiFi"
 
 # Get active connection
 active_ssid=$(nmcli -t -f NAME,TYPE con show --active 2>/dev/null | grep ':802-11-wireless$' | cut -d: -f1)
-active_vpn=$(nmcli -t -f NAME,TYPE con show --active 2>/dev/null | grep ':vpn$' | cut -d: -f1)
+active_vpn=$(nmcli -t -f NAME,TYPE con show --active 2>/dev/null | grep ':vpn$' | cut -d: -f1 || true)
 wifi_enabled=$(nmcli radio wifi)
 eth_enabled=$(nmcli radio wwan)  # placeholder, nmcli doesn't have ethernet radio
 
@@ -54,7 +54,7 @@ build_menu() {
     fi
     
     # VPN connections
-    local vpns=$(nmcli -t -f NAME,TYPE con show 2>/dev/null | grep ':vpn$' | cut -d: -f1)
+    local vpns=$(nmcli -t -f NAME,TYPE con show 2>/dev/null | grep ':vpn$' | cut -d: -f1 || true)
     if [[ -n "$vpns" ]]; then
         menu+="🔐  VPN\n"
         while IFS= read -r vpn; do
